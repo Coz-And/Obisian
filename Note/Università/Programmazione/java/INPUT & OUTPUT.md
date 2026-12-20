@@ -29,3 +29,28 @@ INTEGERS  vanno come -22,7 - 0 - 1024, i programmi ricordano i numeri e altri da
 
 Memoria 
 ----------------------------------------------------------------------------------------------
+Ogni variabile ha un nome, un tipo, una dimensione, e un valore, le operazioni che si possono fare in java operation 
+
+| Operazione      | Operator |     |
+| --------------- | -------- | --- |
+| Addizione       | +        |     |
+| Sottrazione     | -        |     |
+| Moltiplicazione | *        |     |
+| Divisione       | /        |     |
+| Resto           | %        |     |
+le espressioni artimetiche in java devono essere scritte in linea per facilitarne l'inserimento, le parentesi sono usate per raggruppare i termini nelle espressioni allo stesso modo delle espressioni algebriche.
+Un'espressione contiene parentesi nidificate, l'espressione nell'insieme più interno di parentesi viene valutata per prima
+
+
+Condizioni 
+----------------------------------------------------------------------------------------------
+
+| Operazione Algebraic | Operazione | Descrizione     |
+| -------------------- | ---------- | --------------- |
+| =                    | ==         | Uguale          |
+| =/                   | !=         | Diverso         |
+| >                    | >          | Maggiore        |
+| <                    | <          | Minore          |
+| >=                   | =>         | Maggiore Uguale |
+| <=                   | <=         | Minore Uguale   |
+pagina 76
