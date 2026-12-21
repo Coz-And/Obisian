@@ -6,3 +6,4 @@ Viene utilizzato una variabile locale, la parola chiave var dice al compilatore 
 
 Random
 --
+pagina 30

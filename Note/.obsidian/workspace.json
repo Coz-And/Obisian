@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Shell/MAC.md",
+                "file": "Università/Programmazione/java/Metodi.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MAC"
+              "title": "Metodi"
             }
           }
         ]
@@ -187,8 +187,8 @@
   },
   "active": "caa87a98305fd4d8",
   "lastOpenFiles": [
-    "Shell/Windows.md",
     "Shell/MAC.md",
+    "Shell/Windows.md",
     "Università/Programmazione/java/Metodi.md",
     "Università/Programmazione/java/INPUT & OUTPUT.md",
     "Università/Programmazione/java/SLide 00.md",
