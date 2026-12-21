@@ -53,4 +53,30 @@ Condizioni
 | <                    | <          | Minore          |
 | >=                   | =>         | Maggiore Uguale |
 | <=                   | <=         | Minore Uguale   |
-pagina 76
+oggetti e classe String in Java
+---
+gestione degli oggetti : 
+- oggetti predefiniti System.out e System.in, gestiti direttamente dalla classe system
+- oggetti creati tramite Scanner e istaziati con l'operatore new 
+Operazioni fondamentali sulle stringhe :
+- inizializzazione : creazione di stringhe popolate o vuote ("").
+-  .letght () --> restituisce la lunghezza in caratteri della stringa.
+-  .equals () --> confronta il contenuto tra due oggeti [String]
+- .isEmpty () --> controllo testuale non contiene caratteri 
+
+
+Per Creare una stringa Vuota bisogna fare  : 
+[String  nome =  "";]
+
+Concatenazione di Stringhe 
+---
+Operatore  " + ", viene utilizzato per unire duo o più oggetti di String, accoda i caratteri delle stringhe successive direttamente alla fine della prima, Genera una nuova combinazione testuale mantenendo la sequenza ordinata dalle stringhe unite
+
+Metodi StartsWith( ) e endWith ( )
+---
+.startsWith ( ) : 
+ Verifica se la stringa inizia con una determinata sottostringa
+
+  .endsWith ( ): 
+  Verifica se la stringa termina con una determinata sottostringa
+
