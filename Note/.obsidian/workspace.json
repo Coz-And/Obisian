@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Università/Programmazione/java/Metodi.md",
+                "file": "Università/Architettura2/Strutturale.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Metodi"
+              "title": "Strutturale"
             }
           }
         ]
@@ -185,11 +188,16 @@
       "bases:Crea nuova Base": false
     }
   },
-  "active": "caa87a98305fd4d8",
+  "active": "4868eef80c16afe6",
   "lastOpenFiles": [
+    "Università/img/Pasted image 20261228193447.png",
+    "Università/img",
+    "Università/Programmazione/java/Metodi.md",
+    "Università/Architettura2/Strutturale.md",
+    "Università/Architettura2",
+    "Senza nome 1",
     "Shell/MAC.md",
     "Shell/Windows.md",
-    "Università/Programmazione/java/Metodi.md",
     "Università/Programmazione/java/INPUT & OUTPUT.md",
     "Università/Programmazione/java/SLide 00.md",
     "Shell/Linux.md",
